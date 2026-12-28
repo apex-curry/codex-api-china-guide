@@ -91,7 +91,7 @@ python test_claude.py --config "[本地配置文件路径]"
 - [GPT 统计结果](results/20261228-180706/summary.json)
 - [Claude 逐请求记录](results/20261228-181122-claude/requests.json)
 - [Claude 统计结果](results/20261228-181122-claude/summary.json)
-日志保存在本地，尚未上传公开。脚本不会主动记录请求密钥，结果也会执行密钥替换，发布前仍需检查是否有其他敏感信息。
+本次公开日志已移除推理内容、签名和响应标识，保留测试指标与工具调用信息。完整口径和复现说明见 [测试结果索引](results/README.md)。脚本会替换配置中的密钥，重新运行后的日志仍须人工检查并脱敏后再公开。
 
 ## 关于渠道，我们会把这些补清楚
 

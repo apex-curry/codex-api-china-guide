@@ -1,0 +1,906 @@
+[
+  {
+    "test": "chat_stream_1",
+    "started_at": "2026-12-28T10:07:06.750081+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ],
+      "stream": true,
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": 3.045772,
+    "complete": true,
+    "text": "323",
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 5,
+      "total_tokens": 24
+    },
+    "events": [
+      {
+        "elapsed_s": 3.045729,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452427,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 3.045769,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452427,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": "323"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 3.045782,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452427,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": ""
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 3.045791,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452427,
+          "model": "gpt-6.3-astra",
+          "choices": [],
+          "usage": {
+            "prompt_tokens": 19,
+            "completion_tokens": 5,
+            "total_tokens": 24
+          },
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 3.045796,
+        "data": "[DONE]"
+      }
+    ],
+    "finish_reason": "stop",
+    "elapsed_s": 3.045892,
+    "content_check_passed": true
+  },
+  {
+    "test": "chat_stream_2",
+    "started_at": "2026-12-28T10:07:09.796619+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ],
+      "stream": true,
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": 2.02659,
+    "complete": true,
+    "text": "323",
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 5,
+      "total_tokens": 24
+    },
+    "events": [
+      {
+        "elapsed_s": 2.02656,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452430,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 2.026588,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452430,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": "323"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 2.067429,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452430,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": ""
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 2.067453,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452430,
+          "model": "gpt-6.3-astra",
+          "choices": [],
+          "usage": {
+            "prompt_tokens": 19,
+            "completion_tokens": 5,
+            "total_tokens": 24
+          },
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 2.06746,
+        "data": "[DONE]"
+      }
+    ],
+    "finish_reason": "stop",
+    "elapsed_s": 2.067555,
+    "content_check_passed": true
+  },
+  {
+    "test": "chat_stream_3",
+    "started_at": "2026-12-28T10:07:11.864691+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ],
+      "stream": true,
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": 4.243564,
+    "complete": true,
+    "text": "323",
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 5,
+      "total_tokens": 24
+    },
+    "events": [
+      {
+        "elapsed_s": 4.243546,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452433,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 4.243563,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452433,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": "323"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 4.243571,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452433,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": ""
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 4.24358,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452433,
+          "model": "gpt-6.3-astra",
+          "choices": [],
+          "usage": {
+            "prompt_tokens": 19,
+            "completion_tokens": 5,
+            "total_tokens": 24
+          },
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 4.243585,
+        "data": "[DONE]"
+      }
+    ],
+    "finish_reason": "stop",
+    "elapsed_s": 4.243667,
+    "content_check_passed": true
+  },
+  {
+    "test": "chat_stream_4",
+    "started_at": "2026-12-28T10:07:16.108913+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ],
+      "stream": true,
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": 6.063922,
+    "complete": true,
+    "text": "323",
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 5,
+      "total_tokens": 24
+    },
+    "events": [
+      {
+        "elapsed_s": 6.063892,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452440,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 6.063919,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452440,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": "323"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 6.063938,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452440,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": ""
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 6.063954,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452440,
+          "model": "gpt-6.3-astra",
+          "choices": [],
+          "usage": {
+            "prompt_tokens": 19,
+            "completion_tokens": 5,
+            "total_tokens": 24
+          },
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 6.063964,
+        "data": "[DONE]"
+      }
+    ],
+    "finish_reason": "stop",
+    "elapsed_s": 6.064085,
+    "content_check_passed": true
+  },
+  {
+    "test": "chat_stream_5",
+    "started_at": "2026-12-28T10:07:22.173919+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ],
+      "stream": true,
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": 8.590778,
+    "complete": true,
+    "text": "323",
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 5,
+      "total_tokens": 24
+    },
+    "events": [
+      {
+        "elapsed_s": 8.590742,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452448,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 8.590776,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452448,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": "323"
+              },
+              "finish_reason": null
+            }
+          ],
+          "service_tier": "priority"
+        }
+      },
+      {
+        "elapsed_s": 8.590787,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452448,
+          "model": "gpt-6.3-astra",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "content": ""
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 8.590795,
+        "data": {
+          "id": "[REDACTED_ID]",
+          "object": "chat.completion.chunk",
+          "created": 1798452448,
+          "model": "gpt-6.3-astra",
+          "choices": [],
+          "usage": {
+            "prompt_tokens": 19,
+            "completion_tokens": 5,
+            "total_tokens": 24
+          },
+          "service_tier": "default"
+        }
+      },
+      {
+        "elapsed_s": 8.5908,
+        "data": "[DONE]"
+      }
+    ],
+    "finish_reason": "stop",
+    "elapsed_s": 8.590898,
+    "content_check_passed": true
+  },
+  {
+    "test": "responses_basic",
+    "started_at": "2026-12-28T10:07:30.765468+00:00",
+    "endpoint": "/responses",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "input": "Compute 17 * 19. Reply with the integer only.",
+      "max_output_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": null,
+    "complete": true,
+    "text": "",
+    "usage": {
+      "input_tokens": 19,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_30m_tokens": 0,
+          "ttl_12h_tokens": 0
+        }
+      },
+      "output_tokens": 5,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 24,
+      "attribution": {
+        "items": {
+          "msg_0dce8220e98a875f016b3234e98c1887d2b179d755d83f9715": {
+            "input_tokens": 17,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 0,
+            "content": [
+              {
+                "input_tokens": 17,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 0
+              }
+            ]
+          },
+          "msg_0dce8220e98a875f016b3234ea7efc87d28fe489f4444d8982": {
+            "input_tokens": 2,
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "output_tokens": 5,
+            "content": [
+              {
+                "input_tokens": 2,
+                "cached_tokens": 0,
+                "cache_write_tokens": 0,
+                "output_tokens": 5
+              }
+            ]
+          }
+        }
+      }
+    },
+    "events": [],
+    "response": {
+      "access_programs": {
+        "cyber": "standard"
+      },
+      "background": false,
+      "completed_at": 1798452458,
+      "created_at": 1798452457,
+      "error": null,
+      "frequency_penalty": 0.0,
+      "id": "[REDACTED_ID]",
+      "image": {
+        "context_compression": "disabled"
+      },
+      "incomplete_details": null,
+      "input_transformations": [],
+      "instructions": null,
+      "max_output_tokens": null,
+      "max_tool_calls": null,
+      "model": "gpt-6.3-astra",
+      "moderation": null,
+      "object": "response",
+      "output": [
+        {
+          "type": "message",
+          "id": "[REDACTED_ID]",
+          "role": "assistant",
+          "status": "completed",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "323",
+              "annotations": [],
+              "logprobs": []
+            }
+          ],
+          "phase": "final_answer"
+        }
+      ],
+      "parallel_tool_calls": true,
+      "presence_penalty": 0.0,
+      "previous_response_id": null,
+      "prompt_cache_retention": "24h",
+      "reasoning": {
+        "context": "all_turns",
+        "effort": "medium",
+        "summary": null,
+        "mode": "standard"
+      },
+      "service_tier": "default",
+      "status": "completed",
+      "store": false,
+      "temperature": 1.0,
+      "text": {
+        "format": {
+          "type": "text"
+        },
+        "verbosity": "medium"
+      },
+      "tool_choice": "auto",
+      "tool_usage": {
+        "image_gen": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "input_tokens_details": {
+            "text_tokens": 0,
+            "image_tokens": 0
+          },
+          "output_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 0
+          }
+        },
+        "web_search": {
+          "num_requests": 0
+        }
+      },
+      "tools": [],
+      "top_logprobs": 0,
+      "top_p": 1.0,
+      "truncation": "disabled",
+      "usage": {
+        "input_tokens": 19,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 24,
+        "attribution": {
+          "items": {
+            "msg_0dce8220e98a875f016b3234e98c1887d2b179d755d83f9715": {
+              "input_tokens": 17,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 17,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0dce8220e98a875f016b3234ea7efc87d28fe489f4444d8982": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 5,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 5
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "elapsed_s": 9.929622,
+    "content_check_passed": true
+  },
+  {
+    "test": "chat_tool_request",
+    "started_at": "2026-12-28T10:07:40.695876+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use the add tool to add 17 and 19. After receiving its result, reply with the integer only."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "[REDACTED_ID]",
+              "type": "function",
+              "function": {
+                "name": "add",
+                "arguments": "{\"a\":17,\"b\":19}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "[REDACTED_ID]",
+          "content": "{\"result\": 36}"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "add",
+            "description": "Add two integers.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "a": {
+                  "type": "integer"
+                },
+                "b": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "a",
+                "b"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      ],
+      "tool_choice": {
+        "type": "function",
+        "function": {
+          "name": "add"
+        }
+      },
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": null,
+    "complete": true,
+    "text": "",
+    "usage": {
+      "prompt_tokens": 148,
+      "completion_tokens": 21,
+      "total_tokens": 169
+    },
+    "events": [],
+    "response": {
+      "id": "[REDACTED_ID]",
+      "object": "chat.completion",
+      "created": 1798452462,
+      "model": "gpt-6.3-astra",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "tool_calls": [
+              {
+                "id": "[REDACTED_ID]",
+                "type": "function",
+                "function": {
+                  "name": "add",
+                  "arguments": "{\"a\":17,\"b\":19}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "tool_calls"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 148,
+        "completion_tokens": 21,
+        "total_tokens": 169
+      },
+      "service_tier": "default"
+    },
+    "elapsed_s": 3.814331,
+    "tool_arguments_valid": true
+  },
+  {
+    "test": "chat_tool_followup",
+    "started_at": "2026-12-28T10:07:44.510708+00:00",
+    "endpoint": "/chat/completions",
+    "request": {
+      "model": "gpt-6.3-astra",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use the add tool to add 17 and 19. After receiving its result, reply with the integer only."
+        },
+        {
+          "role": "assistant",
+          "tool_calls": [
+            {
+              "id": "[REDACTED_ID]",
+              "type": "function",
+              "function": {
+                "name": "add",
+                "arguments": "{\"a\":17,\"b\":19}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "tool_call_id": "[REDACTED_ID]",
+          "content": "{\"result\": 36}"
+        }
+      ],
+      "max_tokens": 128
+    },
+    "status": 200,
+    "first_text_s": null,
+    "complete": true,
+    "text": "",
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 5,
+      "total_tokens": 71
+    },
+    "events": [],
+    "response": {
+      "id": "[REDACTED_ID]",
+      "object": "chat.completion",
+      "created": 1798452465,
+      "model": "gpt-6.3-astra",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "36"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 66,
+        "completion_tokens": 5,
+        "total_tokens": 71
+      },
+      "service_tier": "default"
+    },
+    "elapsed_s": 2.984319,
+    "content_check_passed": true
+  }
+]

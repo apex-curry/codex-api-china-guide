@@ -1,0 +1,1090 @@
+[
+  {
+    "test": "messages_stream_1",
+    "started_at": "2026-12-28T10:11:22.298459+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "stream": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ]
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": 6.336558,
+    "text": "323",
+    "usage": {
+      "input_tokens": 118,
+      "output_tokens": 21,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "events": [
+      {
+        "elapsed_s": 5.929769,
+        "data": {
+          "type": "message_start",
+          "message": {
+            "id": "[REDACTED_ID]",
+            "type": "message",
+            "role": "assistant",
+            "content": [],
+            "model": "claude-fable-5-2",
+            "stop_reason": null,
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            }
+          }
+        }
+      },
+      {
+        "elapsed_s": 5.930898,
+        "data": {
+          "type": "content_block_start",
+          "index": 0,
+          "content_block": {
+            "thinking": "",
+            "signature": "",
+            "type": "thinking"
+          }
+        }
+      },
+      {
+        "elapsed_s": 5.930909,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 5.930919,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 5.930929,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 5.930937,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 5.930944,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 6.336523,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 6.336541,
+        "data": {
+          "type": "content_block_stop",
+          "index": 0
+        }
+      },
+      {
+        "elapsed_s": 6.33655,
+        "data": {
+          "type": "content_block_start",
+          "index": 1,
+          "content_block": {
+            "text": "",
+            "type": "text"
+          }
+        }
+      },
+      {
+        "elapsed_s": 6.336558,
+        "data": {
+          "type": "content_block_delta",
+          "index": 1,
+          "delta": {
+            "type": "text_delta",
+            "text": "323"
+          }
+        }
+      },
+      {
+        "elapsed_s": 6.336568,
+        "data": {
+          "type": "content_block_stop",
+          "index": 1
+        }
+      },
+      {
+        "elapsed_s": 6.336577,
+        "data": {
+          "type": "message_delta",
+          "delta": {
+            "stop_reason": "end_turn"
+          },
+          "usage": {
+            "input_tokens": 118,
+            "output_tokens": 21,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0
+          }
+        }
+      },
+      {
+        "elapsed_s": 6.336585,
+        "data": {
+          "type": "message_stop"
+        }
+      }
+    ],
+    "response_model": "claude-fable-5-2",
+    "stop_reason": "end_turn",
+    "elapsed_s": 6.336693,
+    "content_check_passed": true
+  },
+  {
+    "test": "messages_stream_2",
+    "started_at": "2026-12-28T10:11:28.635729+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "stream": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ]
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": 2.445894,
+    "text": "323",
+    "usage": {
+      "input_tokens": 118,
+      "output_tokens": 22,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "events": [
+      {
+        "elapsed_s": 2.445668,
+        "data": {
+          "type": "message_start",
+          "message": {
+            "id": "[REDACTED_ID]",
+            "type": "message",
+            "role": "assistant",
+            "content": [],
+            "model": "claude-fable-5-2",
+            "stop_reason": null,
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            }
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445725,
+        "data": {
+          "type": "content_block_start",
+          "index": 0,
+          "content_block": {
+            "thinking": "",
+            "signature": "",
+            "type": "thinking"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445746,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445776,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445794,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445812,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445828,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445844,
+        "data": {
+          "type": "content_block_stop",
+          "index": 0
+        }
+      },
+      {
+        "elapsed_s": 2.44586,
+        "data": {
+          "type": "content_block_start",
+          "index": 1,
+          "content_block": {
+            "text": "",
+            "type": "text"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.445894,
+        "data": {
+          "type": "content_block_delta",
+          "index": 1,
+          "delta": {
+            "type": "text_delta",
+            "text": "323"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.600235,
+        "data": {
+          "type": "content_block_stop",
+          "index": 1
+        }
+      },
+      {
+        "elapsed_s": 2.600253,
+        "data": {
+          "type": "message_delta",
+          "delta": {
+            "stop_reason": "end_turn"
+          },
+          "usage": {
+            "input_tokens": 118,
+            "output_tokens": 22,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.600265,
+        "data": {
+          "type": "message_stop"
+        }
+      }
+    ],
+    "response_model": "claude-fable-5-2",
+    "stop_reason": "end_turn",
+    "elapsed_s": 2.600372,
+    "content_check_passed": true
+  },
+  {
+    "test": "messages_stream_3",
+    "started_at": "2026-12-28T10:11:31.236682+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "stream": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ]
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": 1.943896,
+    "text": "323",
+    "usage": {
+      "input_tokens": 118,
+      "output_tokens": 19,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "events": [
+      {
+        "elapsed_s": 1.784002,
+        "data": {
+          "type": "message_start",
+          "message": {
+            "id": "[REDACTED_ID]",
+            "type": "message",
+            "role": "assistant",
+            "content": [],
+            "model": "claude-fable-5-2",
+            "stop_reason": null,
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            }
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.784031,
+        "data": {
+          "type": "content_block_start",
+          "index": 0,
+          "content_block": {
+            "thinking": "",
+            "signature": "",
+            "type": "thinking"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.78404,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.784048,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.785688,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.790642,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.943832,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.943862,
+        "data": {
+          "type": "content_block_stop",
+          "index": 0
+        }
+      },
+      {
+        "elapsed_s": 1.943881,
+        "data": {
+          "type": "content_block_start",
+          "index": 1,
+          "content_block": {
+            "text": "",
+            "type": "text"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.943896,
+        "data": {
+          "type": "content_block_delta",
+          "index": 1,
+          "delta": {
+            "type": "text_delta",
+            "text": "323"
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.943913,
+        "data": {
+          "type": "content_block_stop",
+          "index": 1
+        }
+      },
+      {
+        "elapsed_s": 1.943931,
+        "data": {
+          "type": "message_delta",
+          "delta": {
+            "stop_reason": "end_turn"
+          },
+          "usage": {
+            "input_tokens": 118,
+            "output_tokens": 19,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0
+          }
+        }
+      },
+      {
+        "elapsed_s": 1.943949,
+        "data": {
+          "type": "message_stop"
+        }
+      }
+    ],
+    "response_model": "claude-fable-5-2",
+    "stop_reason": "end_turn",
+    "elapsed_s": 1.944092,
+    "content_check_passed": true
+  },
+  {
+    "test": "messages_stream_4",
+    "started_at": "2026-12-28T10:11:33.181443+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "stream": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ]
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": 3.049146,
+    "text": "323",
+    "usage": {
+      "input_tokens": 118,
+      "output_tokens": 19,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "events": [
+      {
+        "elapsed_s": 3.046815,
+        "data": {
+          "type": "message_start",
+          "message": {
+            "id": "[REDACTED_ID]",
+            "type": "message",
+            "role": "assistant",
+            "content": [],
+            "model": "claude-fable-5-2",
+            "stop_reason": null,
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            }
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049082,
+        "data": {
+          "type": "content_block_start",
+          "index": 0,
+          "content_block": {
+            "thinking": "",
+            "signature": "",
+            "type": "thinking"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049096,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049104,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049111,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049118,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049125,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049132,
+        "data": {
+          "type": "content_block_stop",
+          "index": 0
+        }
+      },
+      {
+        "elapsed_s": 3.049139,
+        "data": {
+          "type": "content_block_start",
+          "index": 1,
+          "content_block": {
+            "text": "",
+            "type": "text"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049146,
+        "data": {
+          "type": "content_block_delta",
+          "index": 1,
+          "delta": {
+            "type": "text_delta",
+            "text": "323"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049154,
+        "data": {
+          "type": "content_block_stop",
+          "index": 1
+        }
+      },
+      {
+        "elapsed_s": 3.049163,
+        "data": {
+          "type": "message_delta",
+          "delta": {
+            "stop_reason": "end_turn"
+          },
+          "usage": {
+            "input_tokens": 118,
+            "output_tokens": 19,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.049183,
+        "data": {
+          "type": "message_stop"
+        }
+      }
+    ],
+    "response_model": "claude-fable-5-2",
+    "stop_reason": "end_turn",
+    "elapsed_s": 3.04926,
+    "content_check_passed": true
+  },
+  {
+    "test": "messages_stream_5",
+    "started_at": "2026-12-28T10:11:36.231415+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "stream": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compute 17 * 19. Reply with the integer only."
+        }
+      ]
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": 3.071254,
+    "text": "323",
+    "usage": {
+      "input_tokens": 118,
+      "output_tokens": 20,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "events": [
+      {
+        "elapsed_s": 2.917381,
+        "data": {
+          "type": "message_start",
+          "message": {
+            "id": "[REDACTED_ID]",
+            "type": "message",
+            "role": "assistant",
+            "content": [],
+            "model": "claude-fable-5-2",
+            "stop_reason": null,
+            "usage": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            }
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.917427,
+        "data": {
+          "type": "content_block_start",
+          "index": 0,
+          "content_block": {
+            "thinking": "",
+            "signature": "",
+            "type": "thinking"
+          }
+        }
+      },
+      {
+        "elapsed_s": 2.917435,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071185,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071203,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071215,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071225,
+        "data": {
+          "type": "content_block_delta",
+          "index": 0,
+          "delta": {
+            "type": "thinking_delta",
+            "thinking": "[REDACTED]"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071238,
+        "data": {
+          "type": "content_block_stop",
+          "index": 0
+        }
+      },
+      {
+        "elapsed_s": 3.071247,
+        "data": {
+          "type": "content_block_start",
+          "index": 1,
+          "content_block": {
+            "text": "",
+            "type": "text"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071254,
+        "data": {
+          "type": "content_block_delta",
+          "index": 1,
+          "delta": {
+            "type": "text_delta",
+            "text": "323"
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071262,
+        "data": {
+          "type": "content_block_stop",
+          "index": 1
+        }
+      },
+      {
+        "elapsed_s": 3.071271,
+        "data": {
+          "type": "message_delta",
+          "delta": {
+            "stop_reason": "end_turn"
+          },
+          "usage": {
+            "input_tokens": 118,
+            "output_tokens": 20,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0
+          }
+        }
+      },
+      {
+        "elapsed_s": 3.071279,
+        "data": {
+          "type": "message_stop"
+        }
+      }
+    ],
+    "response_model": "claude-fable-5-2",
+    "stop_reason": "end_turn",
+    "elapsed_s": 3.07138,
+    "content_check_passed": true
+  },
+  {
+    "test": "messages_tool_request",
+    "started_at": "2026-12-28T10:11:39.303639+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use the add tool to add 17 and 19. After receiving its result, reply with the integer only."
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "[REDACTED_ID]",
+              "name": "add",
+              "input": {
+                "a": 17,
+                "b": 19
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "[REDACTED_ID]",
+              "content": "{\"result\": 36}"
+            }
+          ]
+        }
+      ],
+      "tools": [
+        {
+          "name": "add",
+          "description": "Add two integers.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "a": {
+                "type": "integer"
+              },
+              "b": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "a",
+              "b"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ],
+      "tool_choice": {
+        "type": "tool",
+        "name": "add"
+      }
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": null,
+    "text": "",
+    "usage": {
+      "input_tokens": 356,
+      "output_tokens": 54,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8
+    },
+    "events": [],
+    "response": {
+      "id": "[REDACTED_ID]",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "[REDACTED_ID]",
+          "name": "add",
+          "input": {
+            "a": 17,
+            "b": 19
+          }
+        }
+      ],
+      "model": "claude-fable-5-2",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 356,
+        "output_tokens": 54,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 8
+      }
+    },
+    "response_model": "claude-fable-5-2",
+    "elapsed_s": 6.41622,
+    "tool_arguments_valid": true
+  },
+  {
+    "test": "messages_tool_followup",
+    "started_at": "2026-12-28T10:11:45.720396+00:00",
+    "endpoint": "/messages",
+    "request": {
+      "model": "claude-fable-5-2",
+      "max_tokens": 128,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use the add tool to add 17 and 19. After receiving its result, reply with the integer only."
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "[REDACTED_ID]",
+              "name": "add",
+              "input": {
+                "a": 17,
+                "b": 19
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "tool_use_id": "[REDACTED_ID]",
+              "content": "{\"result\": 36}"
+            }
+          ]
+        }
+      ],
+      "tools": [
+        {
+          "name": "add",
+          "description": "Add two integers.",
+          "input_schema": {
+            "type": "object",
+            "properties": {
+              "a": {
+                "type": "integer"
+              },
+              "b": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "a",
+              "b"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "status": 200,
+    "complete": true,
+    "first_text_s": null,
+    "text": "36",
+    "usage": {
+      "input_tokens": 427,
+      "output_tokens": 3,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8
+    },
+    "events": [],
+    "response": {
+      "id": "[REDACTED_ID]",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "text": "36",
+          "type": "text"
+        }
+      ],
+      "model": "claude-fable-5-2",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 427,
+        "output_tokens": 3,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 8
+      }
+    },
+    "response_model": "claude-fable-5-2",
+    "elapsed_s": 10.171129,
+    "content_check_passed": true
+  }
+]
