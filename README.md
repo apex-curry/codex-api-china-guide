@@ -105,7 +105,7 @@ python test_claude.py --config "[本地配置文件路径]"
 - 欢迎做图文、视频、项目实战，也欢迎提交失败案例。任务、环境、耗时、费用和问题经过尽量记录完整。
 - 测完可以提 PR 到 `results/` 目录，每次提交带上测试说明、脱敏日志和结论，并标注免费额度关系。
 - 不想做内容也可以参与，能复现的 bug 和一份完整测试记录同样有用。
-- 报名或提问走 [Issue 入口](https://github.com/apex-curry/codex-api-china-guide/issues)，也可以联系 [联系邮箱](3396737937@qq.com)。仓库收录目录将在开放投稿前准备好。
+- 报名或提问走 [Issue 入口](https://github.com/apex-curry/codex-api-china-guide/issues)，也可以联系邮箱：3396737937@qq.com。仓库收录目录将在开放投稿前准备好。
 
 ## 想试梦幻AI
 
