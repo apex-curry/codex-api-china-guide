@@ -25,6 +25,7 @@
 | 每个成功编码任务的平均费用 | 未测 | 未测 | 未测 |
 | 实际扣费与缓存计费 | 未核对账单 | 未核对账单 | 未测 |
 | 模型真实来源 | 未核验 | 未核验 | 未测 |
+
 这轮 15 次生成请求都返回了 HTTP 200，两个接口各自的 5 次流式检查和 1 个工具场景也通过了。这里的 HTTP 成功率和工具通过率分开统计。
 目前能确认的是，这两个指定接口在这轮小样本测试中跑通了基础流式输出和一次工具往返。长任务、真实代码修改和晚高峰还没覆盖，也没有其他渠道的数据，暂时不做渠道排名。
 
@@ -75,13 +76,13 @@
 - 
 ## 自检脚本怎么用
 
-需要 Python 3。准备一个本地配置文件，填写 TEST_BASE_URL、TEST_API_KEY 和 TEST_MODEL。使用低余额、可撤销的测试密钥，不要把配置提交到 GitHub。
+需要 Python 3。准备一个本地配置文件例如：[测试.evn.test](result/测试.env.test)，填写 TEST_BASE_URL、TEST_API_KEY 和 TEST_MODEL。使用低余额、可撤销的测试密钥，不要把配置提交到 GitHub。
 先阅读脚本，再按要测的协议运行。
 ```bash
 # GPT 兼容接口，最多 8 次生成请求
-python test_relay.py --config "[本地配置文件路径]"
+python test_relay.py --config "[测试.evn.test]"
 # Anthropic Messages 接口，最多 7 次生成请求
-python test_claude.py --config "[本地配置文件路径]"
+python test_claude.py --config "[测试.evn.test]"
 ```
 这两个脚本都会发起可能计费的 API 请求。输出长度限制不能保证货币费用上限，请同时在服务端限制测试密钥额度。
 两份脚本都将结果保存在独立的时间戳目录，不会覆盖本文。GPT 脚本还会在该目录生成一份单轮报告。
