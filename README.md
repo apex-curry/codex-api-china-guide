@@ -77,7 +77,7 @@
   
 ## 自检脚本怎么用
 
-需要 Python 3。准备一个本地配置文件例如：[测试.evn.test](result/测试.env.test)，填写 TEST_BASE_URL、TEST_API_KEY 和 TEST_MODEL。使用低余额、可撤销的测试密钥，不要把配置提交到 GitHub。
+需要 Python 3。准备一个本地配置文件例如：[测试.evn.test](results/测试.env.test)，填写 TEST_BASE_URL、TEST_API_KEY 和 TEST_MODEL。使用低余额、可撤销的测试密钥，不要把配置提交到 GitHub。
 先阅读脚本，再按要测的协议运行。
 ```bash
 # GPT 兼容接口，最多 8 次生成请求
