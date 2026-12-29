@@ -111,7 +111,7 @@ python test_claude.py --config "[测试.evn.test]"
 - 欢迎做图文、视频、项目实战，也欢迎提交失败案例。任务、环境、耗时、费用和问题经过尽量记录完整。
 - 测完可以提 PR 到 `results/` 目录，每次提交带上测试说明、脱敏日志和结论，并标注免费额度关系。
 - 不想做内容也可以参与，能复现的 bug 和一份完整测试记录同样有用。
-- 创作者报名或提问可以[开个 Issue](https://github.com/apex-curry/codex-api-china-guide/issues)，也可以发邮件到 3396737937@qq.com。
+- 创作者报名或提问可以[开个 Issue](https://github.com/apex-curry/codex-api-china-guide/issues)，也可以发邮件到 2816378531@qq.com。
 
 **梦幻AI 种子计划 · 开放申请**
 
